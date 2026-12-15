@@ -24,9 +24,9 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
-    "fastmcp>=4.2.7,<5",
+    "fastmcp>=4.2.9,<5",
     "httpx>=0.29.0",
-    "uvicorn>=0.55.0",
+    "uvicorn>=0.56.0",
     "python-dotenv>=1.2.4",
     # Pinned to an immutable commit tarball until pete-mcp-core is on PyPI.
     # Revert to "pete-mcp-core>=0.1.0" once it publishes.
@@ -35,7 +35,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "ruff>=0.17.6",
+    "ruff>=0.17.7",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "respx>=0.23.1",
